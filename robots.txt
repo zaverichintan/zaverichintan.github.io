@@ -1,6 +1,7 @@
 # robots.txt for https://zaverichintan.github.io/
 
 User-agent: *
+Allow: /
 Disallow: /legacy/   # archived previous version of this site
 
 Sitemap: https://zaverichintan.github.io/sitemap.xml
