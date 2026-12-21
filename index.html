@@ -65,10 +65,10 @@
   <div class="nav__inner">
     <a class="nav__brand" href="#top">Chintan Zaveri</a>
     <div class="nav__links">
-      <a href="#experience">Experience</a>
-      <a href="#skills">Skills</a>
       <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
       <a href="#publications">Publications</a>
+      <a href="#skills">Skills</a>
       <a href="#contact">Contact</a>
     </div>
     <button class="theme-toggle" type="button" id="theme-toggle" aria-label="Toggle colour theme">
@@ -128,6 +128,94 @@
     </div>
   </div>
 </header>
+
+<section class="section" id="projects">
+  <div class="wrap wrap--wide">
+    <h2 class="section__title">Projects</h2>
+    <div class="cards">
+
+      <article class="card">
+        <a class="card__shot" href="https://genyad.com" target="_blank" rel="noopener">
+          <img src="img/projects/genyad.jpg" alt="Genyad landing page" loading="lazy" width="1280">
+        </a>
+        <span class="card__tag">LLM, Computer vision</span>
+        <h3><a href="https://genyad.com" target="_blank" rel="noopener">Genyad: video ad variations</a></h3>
+        <p>RAG-based video ad composer built from existing footage. Computer vision splits source
+           videos into segments, and LLMs recompose them into new, engaging ad variations. Deployed
+           in production at <a href="https://genyad.com" target="_blank" rel="noopener">genyad.com</a>.</p>
+      </article>
+
+      <article class="card">
+        <a class="card__shot" href="https://zaverichintan.github.io/physics/" target="_blank" rel="noopener">
+          <img src="img/projects/physics.jpg" alt="Quantitative phase atlas of human erythrocytes" loading="lazy" width="1280">
+        </a>
+        <span class="card__tag">Physics, Simulations</span>
+        <h3><a href="https://zaverichintan.github.io/physics/" target="_blank" rel="noopener">Physics project</a></h3>
+        <p>Interactive physics simulations and explorations published at
+           <a href="https://zaverichintan.github.io/physics/" target="_blank" rel="noopener">zaverichintan.github.io/physics</a>.</p>
+      </article>
+
+      <article class="card">
+        <a class="card__shot" href="https://zaverichintan.github.io/Intention-based-Long-Term-Human-Motion-Anticipation/" target="_blank" rel="noopener">
+          <img src="img/projects/motion.jpg" alt="Action-conditioned motion forecast demo" loading="lazy" width="1280">
+        </a>
+        <span class="card__tag">Deep learning, PyTorch</span>
+        <h3><a href="https://github.com/zaverichintan/Intention-based-Long-Term-Human-Motion-Anticipation" target="_blank" rel="noopener">Human motion forecasting with GANs</a></h3>
+        <p>Adversarially trained models for long-term human pose prediction, developed in PyTorch
+           alongside the 3DV 2021 publication. Try the
+           <a href="https://zaverichintan.github.io/Intention-based-Long-Term-Human-Motion-Anticipation/" target="_blank" rel="noopener">live demo</a>,
+           read the <a href="https://ieeexplore.ieee.org/abstract/document/9665861" target="_blank" rel="noopener">paper on IEEE Xplore</a>,
+           or see the <a href="https://github.com/zaverichintan/Intention-based-Long-Term-Human-Motion-Anticipation" target="_blank" rel="noopener">source on GitHub</a>.</p>
+      </article>
+
+      <article class="card">
+        <a class="card__shot" href="https://github.com/zaverichintan/IEX-forecasting/blob/master/Demand-Model/forecast_benchmark/REPORT.md" target="_blank" rel="noopener">
+          <img src="img/projects/iex.jpg" alt="Demand forecast against actuals for the best models" loading="lazy" width="1280">
+        </a>
+        <span class="card__tag">Forecasting, Time series</span>
+        <h3><a href="https://github.com/zaverichintan/IEX-forecasting" target="_blank" rel="noopener">Electricity demand and generation forecasting</a></h3>
+        <p>Benchmark of forecasting models for Indian state electricity demand and generation.
+           SARIMAX with temperature, holiday flags and an annual cycle gives 6.7% MAPE on a
+           356-day holdout, against 7.7% for a seasonal naive baseline. A pretrained Chronos-2
+           model reaches 6.5% with no training. Read the
+           <a href="https://github.com/zaverichintan/IEX-forecasting/blob/master/Demand-Model/forecast_benchmark/REPORT.md" target="_blank" rel="noopener">full report</a> or see the
+           <a href="https://github.com/zaverichintan/IEX-forecasting" target="_blank" rel="noopener">source on GitHub</a>.</p>
+      </article>
+
+    </div>
+
+    <details class="archive">
+      <summary>Earlier and academic projects</summary>
+      <div class="cards">
+
+      <article class="card">
+        <div class="card__shot">
+          <video src="img/projects/robo.mp4" poster="img/projects/robo.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Robotic arm sorting objects"></video>
+        </div>
+        <span class="card__tag">Robotics, C++</span>
+        <h3>Robo Sorting</h3>
+        <p>Vision-guided object sorting with a robotic arm, using C++ and OpenCV for detection and
+           pick-and-place control.</p>
+      </article>
+
+      <article class="card">
+        <span class="card__tag">Computer vision</span>
+        <h3>Border Surveillance System</h3>
+        <p>Capture and processing of video from multiple synchronised cameras for movement
+           detection across a monitored perimeter.</p>
+      </article>
+
+      <article class="card">
+        <span class="card__tag">Image processing</span>
+        <h3>Image segmentation</h3>
+        <p>Segmentation using watershed and active contour (snakes) algorithms, forming the basis
+           for the malaria diagnosis work published in IJSRD.</p>
+      </article>
+
+      </div>
+    </details>
+  </div>
+</section>
 
 <section class="section" id="experience">
   <div class="wrap">
@@ -210,6 +298,25 @@
   </div>
 </section>
 
+<section class="section" id="publications">
+  <div class="wrap">
+    <h2 class="section__title">Publications and awards</h2>
+    <div class="rows">
+      <article class="row">
+        <h3 class="row__title"><a href="https://ieeexplore.ieee.org/abstract/document/9665861" target="_blank" rel="noopener">Intention-based Long-Term Human Motion Anticipation</a></h3>
+        <p class="row__meta">3DV 2021</p>
+        <p class="row__desc">International Conference on 3D Vision, under the supervision of
+           Prof. Dr. Juergen Gall, University of Bonn. <a href="https://ieeexplore.ieee.org/abstract/document/9665861" target="_blank" rel="noopener">IEEE Xplore</a>.</p>
+      </article>
+      <article class="row">
+        <h3 class="row__title">WBC segmentation using watershed and snake algorithms for diagnosis of Malaria</h3>
+        <p class="row__meta">IJSRD, Nov 2017</p>
+        <p class="row__desc">International Journal for Scientific Research and Development.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
 <section class="section" id="skills">
   <div class="wrap">
     <h2 class="section__title">Skills</h2>
@@ -224,15 +331,20 @@
           <li>GraphRAG</li>
           <li>Knowledge graphs</li>
           <li>Vector databases</li>
-          <li>MCP</li>
-          <li>Tool calling</li>
-          <li>Prompt engineering</li>
-          <li>LLM fine-tuning</li>
-          <li>Evaluation frameworks</li>
-          <li>AI observability</li>
-          <li>LangSmith</li>
-          <li>Natural language processing</li>
         </ul>
+        <details class="more">
+          <summary>8 more</summary>
+          <ul class="chips">
+            <li>MCP</li>
+            <li>Tool calling</li>
+            <li>Prompt engineering</li>
+            <li>LLM fine-tuning</li>
+            <li>Evaluation frameworks</li>
+            <li>AI observability</li>
+            <li>LangSmith</li>
+            <li>Natural language processing</li>
+          </ul>
+        </details>
       </div>
       <div class="skillset">
         <p class="skillset__label">Deep learning and computer vision</p>
@@ -255,9 +367,14 @@
           <li>JavaScript</li>
           <li>Node.js</li>
           <li>PHP</li>
-          <li>AngularJS</li>
-          <li>jQuery</li>
         </ul>
+        <details class="more">
+          <summary>2 more</summary>
+          <ul class="chips">
+            <li>AngularJS</li>
+            <li>jQuery</li>
+          </ul>
+        </details>
       </div>
       <div class="skillset">
         <p class="skillset__label">Cloud, DevOps and architecture</p>
@@ -269,13 +386,18 @@
           <li class="is-core">Docker</li>
           <li>Git</li>
           <li>CI/CD</li>
-          <li>DevSecOps</li>
-          <li>Distributed systems</li>
-          <li>Enterprise architecture</li>
-          <li>Solution architecture</li>
-          <li>Microservices</li>
-          <li>System integration</li>
         </ul>
+        <details class="more">
+          <summary>6 more</summary>
+          <ul class="chips">
+            <li>DevSecOps</li>
+            <li>Distributed systems</li>
+            <li>Enterprise architecture</li>
+            <li>Solution architecture</li>
+            <li>Microservices</li>
+            <li>System integration</li>
+          </ul>
+        </details>
       </div>
       <div class="skillset">
         <p class="skillset__label">Databases</p>
@@ -302,106 +424,6 @@
           <li>Data structures and algorithms</li>
         </ul>
       </div>
-    </div>
-  </div>
-</section>
-
-<section class="section" id="projects">
-  <div class="wrap wrap--wide">
-    <h2 class="section__title">Projects</h2>
-    <div class="cards">
-
-      <article class="card">
-        <a class="card__shot" href="https://genyad.com" target="_blank" rel="noopener">
-          <img src="img/projects/genyad.jpg" alt="Genyad landing page" loading="lazy" width="1280">
-        </a>
-        <span class="card__tag">LLM, Computer vision</span>
-        <h3><a href="https://genyad.com" target="_blank" rel="noopener">Genyad: video ad variations</a></h3>
-        <p>RAG-based video ad composer built from existing footage. Computer vision splits source
-           videos into segments, and LLMs recompose them into new, engaging ad variations. Deployed
-           in production at <a href="https://genyad.com" target="_blank" rel="noopener">genyad.com</a>.</p>
-      </article>
-
-      <article class="card">
-        <a class="card__shot" href="https://zaverichintan.github.io/physics/" target="_blank" rel="noopener">
-          <img src="img/projects/physics.jpg" alt="Quantitative phase atlas of human erythrocytes" loading="lazy" width="1280">
-        </a>
-        <span class="card__tag">Physics, Simulations</span>
-        <h3><a href="https://zaverichintan.github.io/physics/" target="_blank" rel="noopener">Physics project</a></h3>
-        <p>Interactive physics simulations and explorations published at
-           <a href="https://zaverichintan.github.io/physics/" target="_blank" rel="noopener">zaverichintan.github.io/physics</a>.</p>
-      </article>
-
-      <article class="card">
-        <a class="card__shot" href="https://zaverichintan.github.io/Intention-based-Long-Term-Human-Motion-Anticipation/" target="_blank" rel="noopener">
-          <img src="img/projects/motion.jpg" alt="Action-conditioned motion forecast demo" loading="lazy" width="1280">
-        </a>
-        <span class="card__tag">Deep learning, PyTorch</span>
-        <h3><a href="https://github.com/zaverichintan/Intention-based-Long-Term-Human-Motion-Anticipation" target="_blank" rel="noopener">Human motion forecasting with GANs</a></h3>
-        <p>Adversarially trained models for long-term human pose prediction, developed in PyTorch
-           alongside the 3DV 2021 publication. Try the
-           <a href="https://zaverichintan.github.io/Intention-based-Long-Term-Human-Motion-Anticipation/" target="_blank" rel="noopener">live demo</a>,
-           read the <a href="https://ieeexplore.ieee.org/abstract/document/9665861" target="_blank" rel="noopener">paper on IEEE Xplore</a>,
-           or see the <a href="https://github.com/zaverichintan/Intention-based-Long-Term-Human-Motion-Anticipation" target="_blank" rel="noopener">source on GitHub</a>.</p>
-      </article>
-
-      <article class="card">
-        <a class="card__shot" href="https://github.com/zaverichintan/IEX-forecasting/blob/master/Demand-Model/forecast_benchmark/REPORT.md" target="_blank" rel="noopener">
-          <img src="img/projects/iex.jpg" alt="Demand forecast against actuals for the best models" loading="lazy" width="1280">
-        </a>
-        <span class="card__tag">Forecasting, Time series</span>
-        <h3><a href="https://github.com/zaverichintan/IEX-forecasting" target="_blank" rel="noopener">Electricity demand and generation forecasting</a></h3>
-        <p>Benchmark of forecasting models for Indian state electricity demand and generation.
-           SARIMAX with temperature, holiday flags and an annual cycle gives 6.7% MAPE on a
-           356-day holdout, against 7.7% for a seasonal naive baseline. A pretrained Chronos-2
-           model reaches 6.5% with no training. Read the
-           <a href="https://github.com/zaverichintan/IEX-forecasting/blob/master/Demand-Model/forecast_benchmark/REPORT.md" target="_blank" rel="noopener">full report</a> or see the
-           <a href="https://github.com/zaverichintan/IEX-forecasting" target="_blank" rel="noopener">source on GitHub</a>.</p>
-      </article>
-
-      <article class="card">
-        <div class="card__shot">
-          <video src="img/projects/robo.mp4" poster="img/projects/robo.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Robotic arm sorting objects"></video>
-        </div>
-        <span class="card__tag">Robotics, C++</span>
-        <h3>Robo Sorting</h3>
-        <p>Vision-guided object sorting with a robotic arm, using C++ and OpenCV for detection and
-           pick-and-place control.</p>
-      </article>
-
-      <article class="card">
-        <span class="card__tag">Computer vision</span>
-        <h3>Border Surveillance System</h3>
-        <p>Capture and processing of video from multiple synchronised cameras for movement
-           detection across a monitored perimeter.</p>
-      </article>
-
-      <article class="card">
-        <span class="card__tag">Image processing</span>
-        <h3>Image segmentation</h3>
-        <p>Segmentation using watershed and active contour (snakes) algorithms, forming the basis
-           for the malaria diagnosis work published in IJSRD.</p>
-      </article>
-
-    </div>
-  </div>
-</section>
-
-<section class="section" id="publications">
-  <div class="wrap">
-    <h2 class="section__title">Publications and awards</h2>
-    <div class="rows">
-      <article class="row">
-        <h3 class="row__title"><a href="https://ieeexplore.ieee.org/abstract/document/9665861" target="_blank" rel="noopener">Intention-based Long-Term Human Motion Anticipation</a></h3>
-        <p class="row__meta">3DV 2021</p>
-        <p class="row__desc">International Conference on 3D Vision, under the supervision of
-           Prof. Dr. Juergen Gall, University of Bonn. <a href="https://ieeexplore.ieee.org/abstract/document/9665861" target="_blank" rel="noopener">IEEE Xplore</a>.</p>
-      </article>
-      <article class="row">
-        <h3 class="row__title">WBC segmentation using watershed and snake algorithms for diagnosis of Malaria</h3>
-        <p class="row__meta">IJSRD, Nov 2017</p>
-        <p class="row__desc">International Journal for Scientific Research and Development.</p>
-      </article>
     </div>
   </div>
 </section>

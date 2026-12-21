@@ -302,3 +302,20 @@ a:hover { text-decoration: underline; }
 .footer a { color: var(--fg-muted); }
 .footer__spacer { margin-left: auto; }
 @media (max-width: 560px) { .footer__spacer { margin-left: 0; } }
+
+/* ---------- collapsible extras ---------- */
+.more { margin-top: 9px; }
+.more summary, .archive summary {
+  cursor: pointer; width: fit-content; font-family: var(--mono); font-size: 12.5px;
+  color: var(--fg-muted); padding: 4px 10px; border: 1px dashed var(--border);
+  border-radius: 999px; list-style: none;
+}
+.more summary::-webkit-details-marker, .archive summary::-webkit-details-marker { display: none; }
+.more summary::before { content: "+ "; }
+.more[open] summary::before { content: "\2212  "; }
+.more[open] summary { margin-bottom: 9px; }
+.archive { margin-top: 26px; }
+.archive summary { font-size: 13.5px; padding: 7px 14px; }
+.archive summary::before { content: "+ "; }
+.archive[open] summary::before { content: "\2212  "; }
+.archive[open] summary { margin-bottom: 18px; }
