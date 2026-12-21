@@ -253,6 +253,12 @@ a:hover { text-decoration: underline; }
   background: var(--bg-raised); transition: border-color .15s ease, transform .15s ease;
 }
 .card:hover { border-color: var(--border); transform: translateY(-2px); }
+.card__shot {
+  display: block; margin: -18px -18px 14px; overflow: hidden;
+  border-radius: var(--radius) var(--radius) 0 0; border-bottom: 1px solid var(--border-soft);
+  aspect-ratio: 16 / 9; background: var(--bg);
+}
+.card__shot img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top left; }
 .card h3 { margin: 0 0 7px; font-size: 16px; font-weight: 650; letter-spacing: -0.01em; }
 .card p { margin: 0; font-size: 14.5px; color: var(--fg-muted); }
 .card__tag {
